@@ -1,6 +1,6 @@
 # Ask Your Sales Data
 
-[Open the live app](https://ayj22-ask-your-sales-data.streamlit.app) · [Read its story](https://ayj22.github.io/northgate-portfolio/sequel.html)
+[Open the live app](https://ayj22-ask-your-sales-data.streamlit.app/?embed=true) · [Read its story](https://ayj22.github.io/northgate-portfolio/sequel.html)
 
 **Can anyone ask the sales data a question, without risk?**
 

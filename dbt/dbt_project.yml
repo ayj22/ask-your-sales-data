@@ -1,0 +1,12 @@
+name: sequelagent
+version: "1.0.0"
+profile: sequelagent
+model-paths: ["models"]
+models:
+  sequelagent:
+    staging:
+      +materialized: view
+      +schema: staging
+    marts:
+      +materialized: table
+      +schema: analytics
